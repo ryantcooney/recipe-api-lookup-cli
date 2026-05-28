@@ -69,7 +69,7 @@ This project demonstrates:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOURUSERNAME/recipe-api-lookup-cli.git
+git clone https://github.com/ryantcooney/recipe-api-lookup-cli.git
 cd recipe-api-lookup-cli
 ```
 
